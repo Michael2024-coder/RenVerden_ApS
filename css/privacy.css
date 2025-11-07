@@ -1,0 +1,3 @@
+@import "style.css";
+/* privacy-specific */
+.container p{color:var(--muted)}

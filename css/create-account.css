@@ -1,0 +1,87 @@
+@import "style.css";
+
+/* Create Account / Membership Page Styles */
+
+/* Membership Section */
+.membership-info {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+  padding: 0 1rem;
+}
+
+.membership-card {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.6rem;
+  max-width: 450px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.membership-card:hover {
+  transform: translateY(-5px);
+}
+
+.membership-card h3 {
+  color: var(--blue);
+  margin-bottom: 0.5rem;
+}
+
+.membership-card .price {
+  font-size: 1.2rem;
+  color: var(--green);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.membership-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.membership-card ul li {
+  margin-bottom: 0.4rem;
+  color: var(--muted);
+}
+
+/* Form refinements */
+.form-wrap {
+  margin-top: 1rem;
+}
+
+.form-actions {
+  justify-content: center;
+}
+
+.btn {
+  background: var(--blue);
+  color: #fff;
+}
+
+.btn.secondary {
+  border: 2px solid var(--blue);
+  color: var(--blue);
+}
+
+.btn.secondary:hover {
+  background: var(--green);
+  color: #fff;
+  border-color: var(--green);
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .membership-card {
+    margin: 0 1rem;
+  }
+
+  .membership-card .price {
+    font-size: 1.05rem;
+  }
+
+  .form-wrap {
+    padding: 1rem;
+  }
+}

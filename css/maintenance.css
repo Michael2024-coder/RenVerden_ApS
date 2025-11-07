@@ -1,0 +1,10 @@
+.maintenance-container {
+  text-align: center;
+  padding: 60px 20px;
+  background: var(--gray);
+}
+
+.maintenance-container h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}

@@ -1,0 +1,72 @@
+@import "style.css";
+
+/* Login page specific */
+.form-wrap {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 1.8rem;
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+
+.section-title {
+  text-align: center;
+  color: var(--blue);
+  margin-bottom: 1.25rem;
+}
+
+.form-row {
+  text-align: left;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.login-btn {
+  width: 60%;
+  text-align: center;
+}
+
+.no-account {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.no-account a {
+  color: var(--blue);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.no-account a:hover {
+  color: var(--green);
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .form-wrap {
+    margin: 0 1rem;
+    padding: 1.4rem;
+  }
+
+  .login-btn {
+    width: 100%;
+  }
+
+  .no-account {
+    font-size: 0.9rem;
+  }
+}
+
+@media (min-width: 481px) and (max-width: 899px) {
+  .login-btn {
+    width: 70%;
+  }
+}

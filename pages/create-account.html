@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Create Account / Subscription — RenVerden ApS</title>
+  <link rel="stylesheet" href="/css/create-account.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner container">
+      <div class="logo">RenVerden ApS</div>
+      <nav class="nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="booking.html">Book</a></li>
+          <li><a class="active" href="create-account.html">Membership</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="container">
+        <h2 class="section-title">RenVerden Membership</h2>
+        <p style="max-width:650px;margin:0 auto 2rem;text-align:center;">
+          Join our RenVerden membership — one plan, one mission: a cleaner, brighter world.
+          You’ll enjoy reliable, eco-friendly cleaning services and flexible scheduling.
+        </p>
+
+        <div class="membership-info">
+          <div class="membership-card">
+            <h3>Membership Plan</h3>
+            <div class="price">999 SEK / month</div>
+            <ul>
+              <li>Includes one scheduled cleaning per week</li>
+              <li>Eco-friendly supplies & trusted staff</li>
+              <li>Flexible rescheduling options</li>
+              <li>Access to priority support</li>
+            </ul>
+          </div>
+        </div>
+
+        <h2 class="section-title" style="margin-top:2rem;">Create Your Account</h2>
+        <div class="form-wrap">
+          <form action="#" method="post" aria-label="Create account form">
+            <div class="form-row">
+              <div class="field">
+                <label for="fullname">Full Name</label>
+                <input id="fullname" name="fullname" type="text" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required />
+              </div>
+              <div class="field">
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" type="text" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="address">Address</label>
+                <input id="address" name="address" type="text" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="password">Password</label>
+                <input id="password" name="password" type="password" required />
+              </div>
+              <div class="field">
+                <label for="service">Select Cleaning Type</label>
+                <select id="service" name="service" required>
+                  <option value="">-- Select a Service --</option>
+                  <option value="residential">Residential Cleaning</option>
+                  <option value="commercial">Commercial Cleaning</option>
+                  <option value="rental">Short-Term Rental Cleaning</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn">Create Membership</button>
+              <a href="login.html" class="btn secondary">Already a member?</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner container">
+      <p>© 2025 RenVerden ApS</p>
+      <p>
+        <a href="blog.html">Blog</a> |
+        <a href="faq.html">FAQ</a> |
+        <a href="privacy.html">Privacy</a> |
+        <a href="contact.html">Contact</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

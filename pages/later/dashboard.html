@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dashboard — RenVerden ApS</title>
+  <link rel="stylesheet" href="/css/dashboard.css" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="header-inner container">
+      <div class="logo">RenVerden ApS</div>
+      <nav class="nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="create-account.html">Join</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="dashboard-wrap container">
+      <h2 class="section-title">Dashboard (single page for all roles)</h2>
+
+      <!-- Customer -->
+      <div id="customer" class="db-section">
+        <h3>Customer Dashboard</h3>
+        <div class="db-grid">
+          <div>
+            <p class="kv">Subscription</p>
+            <p>Plan: Standard — Next cleaning: Nov 10, 2025</p>
+            <p><a class="btn" href="booking.html">Manage Subscription</a></p>
+          </div>
+          <div>
+            <p class="kv">Payment History</p>
+            <ul>
+              <li>Oct 15, 2025 - Paid</li>
+              <li>Sep 15, 2025 - Paid</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Worker -->
+      <div id="worker" class="db-section">
+        <h3>Worker Dashboard</h3>
+        <div class="db-grid">
+          <div>
+            <p class="kv">Today's Tasks</p>
+            <ul>
+              <li>Anna Lund — Deep clean — Storgatan 12 — Jun 14, 2028 — 09:00</li>
+              <li>Erik Johansson — Regular clean — Lilla Torg 5 — Jun 16, 2028 — 10:30</li>
+            </ul>
+          </div>
+          <div>
+            <p class="kv">Task History</p>
+            <p><a class="btn" href="#">View Completed Tasks</a></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Admin -->
+      <div id="admin" class="db-section">
+        <h3>Admin Dashboard</h3>
+        <div class="db-grid">
+          <div>
+            <p class="kv">Manage Customers</p>
+            <p><a class="btn" href="#">View Customers</a></p>
+          </div>
+          <div>
+            <p class="kv">Assign Tasks</p>
+            <p><a class="btn" href="#">Assign Worker</a></p>
+          </div>
+          <div>
+            <p class="kv">Feedback</p>
+            <p><a class="btn" href="#">View Feedback</a></p>
+          </div>
+        </div>
+      </div>
+
+      <p style="text-align:center;margin-top:1rem"><a href="index.html">← Back to Homepage</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner container">
+      <p>© 2025 RenVerden ApS</p>
+      <p> <a href="blog.html">Blog</a> | <a href="faq.html">FAQ</a> | <a href="privacy.html">Privacy</a> | <a
+          href="contact.html">Contact</a></p>
+    </div>
+  </footer>
+</body>
+
+</html>

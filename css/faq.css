@@ -1,0 +1,3 @@
+@import "style.css";
+/* faq-specific - no JS */
+details{transition:all .18s}
